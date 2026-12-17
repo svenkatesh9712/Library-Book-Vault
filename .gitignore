@@ -1,0 +1,5 @@
+.mysql/
+out/
+*.zip
+local-db/
+bin/
